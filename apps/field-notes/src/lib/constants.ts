@@ -3,4 +3,4 @@ export const SITE_DESCRIPTION =
   "A static site built with Astro and Cloudflare Workers.";
 export const SITE_URL = "https://field-notes.example";
 export const THEME_COLOR = "#141414";
-export const X_URL = "https://x.com/bridgertower";
+export const X_URL = "https://x.com/bridgerto";

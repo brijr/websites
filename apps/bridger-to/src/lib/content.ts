@@ -11,7 +11,7 @@ export const NAV_LINKS: LinkItem[] = [
 ];
 
 export const SOCIAL_LINKS: LinkItem[] = [
-  { label: "X", href: "https://x.com/bridgertower" },
+  { label: "X", href: "https://x.com/bridgerto" },
   { label: "GitHub", href: "https://github.com/brijr" },
   { label: "YouTube", href: "https://youtube.com/@bridgertower" },
   { label: "LinkedIn", href: "https://linkedin.com/in/brijr" },
